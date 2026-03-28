@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BuildDb>
+    <Tool>
+        <Name>linker</Name>
+        <Parent>
+            <Path>C:\Work_Self_study\GPS_CLOCK\GPS_CLOCK\EWARM\GPS_CLOCK\Exe\GPS_CLOCK.out</Path>
+            <Output>
+                <Path>C:\Work_Self_study\GPS_CLOCK\GPS_CLOCK\EWARM\GPS_CLOCK\List\GPS_CLOCK.map</Path>
+            </Output>
+        </Parent>
+    </Tool>
+</BuildDb>

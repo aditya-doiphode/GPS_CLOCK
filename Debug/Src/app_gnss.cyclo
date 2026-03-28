@@ -1,0 +1,5 @@
+../Src/app_gnss.c:18:6:GNSS_Hardware_init	1
+../Src/app_gnss.c:26:6:GNSS_init	1
+../Src/app_gnss.c:38:6:GNSS_PROCESS	3
+../Src/app_gnss.c:71:6:Sync_Internal_RTC	1
+../Src/app_gnss.c:86:6:My_GNSS_Callback	2
